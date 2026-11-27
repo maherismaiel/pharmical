@@ -3,6 +3,16 @@ import { ArrowUpRight } from "lucide-react";
 
 const cols = [
   {
+    title: "Products",
+    links: [
+      ["Pharmaceuticals", "/pharmaceuticals/"],
+      ["Medical Supplies", "/medical-supplies/"],
+      ["Urgent & Non-registered Medicines", "/unregistered-medicines/"],
+      ["First Aid & HSE", "/first-aid-hse/"],
+      ["Cosmetics & Dental", "/cosmetics-dental/"],
+    ],
+  },
+  {
     title: "Company",
     links: [
       ["About", "#about"],
@@ -26,7 +36,7 @@ const cols = [
       ["info@pharmical.net", "mailto:info@pharmical.net"],
       ["+971 50 821 7281", "tel:+971508217281"],
       ["M35 · Abu Dhabi", "https://maps.google.com/?q=Abu+Dhabi+M35"],
-      ["pharmical.net", "https://www.pharmical.net"],
+      ["العربية", "/ar/"],
     ],
   },
 ];
@@ -50,7 +60,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="lg:col-span-7 grid grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-8">
+          <div className="lg:col-span-7 grid grid-cols-2 gap-6 sm:grid-cols-4 sm:gap-8">
             {cols.map((c) => (
               <div key={c.title}>
                 <div className="text-[10.5px] font-semibold uppercase tracking-[0.22em] text-ink-500 dark:text-ink-300 sm:text-xs">

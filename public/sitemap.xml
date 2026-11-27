@@ -6,7 +6,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/" />
     <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
@@ -15,7 +14,86 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/" />
     <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/pharmaceuticals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/pharmaceuticals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/pharmaceuticals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/pharmaceuticals/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/ar/pharmaceuticals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/pharmaceuticals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/pharmaceuticals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/pharmaceuticals/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/medical-supplies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/medical-supplies/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/medical-supplies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/medical-supplies/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/ar/medical-supplies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/medical-supplies/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/medical-supplies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/medical-supplies/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/unregistered-medicines/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/unregistered-medicines/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/unregistered-medicines/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/unregistered-medicines/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/ar/unregistered-medicines/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/unregistered-medicines/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/unregistered-medicines/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/unregistered-medicines/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/first-aid-hse/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/first-aid-hse/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/first-aid-hse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/first-aid-hse/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/ar/first-aid-hse/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/first-aid-hse/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/first-aid-hse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/first-aid-hse/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/cosmetics-dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/cosmetics-dental/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/cosmetics-dental/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/cosmetics-dental/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pharmical.net/ar/cosmetics-dental/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pharmical.net/cosmetics-dental/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pharmical.net/ar/cosmetics-dental/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pharmical.net/cosmetics-dental/" />
+    <lastmod>2026-11-27</lastmod>
     <priority>0.9</priority>
   </url>
 </urlset>

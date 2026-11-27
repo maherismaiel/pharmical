@@ -98,6 +98,25 @@ export default function ProductRanges() {
             </motion.div>
           ))}
         </div>
+
+        <div className="mt-8 flex flex-wrap items-center gap-2 sm:mt-10">
+          <span className="mr-1 text-sm font-medium text-ink-600 dark:text-ink-200">Browse by category:</span>
+          {[
+            ["Pharmaceuticals & medicines", "/pharmaceuticals/"],
+            ["Medical supplies & devices", "/medical-supplies/"],
+            ["Urgent & non-registered medicines", "/unregistered-medicines/"],
+            ["First aid, HSE & oil-field medical", "/first-aid-hse/"],
+            ["Cosmetics & dental supplies", "/cosmetics-dental/"],
+          ].map(([label, href]) => (
+            <a
+              key={href}
+              href={href}
+              className="rounded-full border border-gray-200 bg-white px-3.5 py-1.5 text-sm font-medium text-ink-800 transition-colors hover:border-brand-violet hover:text-brand-violet dark:border-white/10 dark:bg-white/5 dark:text-ink-100"
+            >
+              {label}
+            </a>
+          ))}
+        </div>
       </div>
     </section>
   );
