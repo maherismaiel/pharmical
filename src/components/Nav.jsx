@@ -55,6 +55,14 @@ export default function Nav() {
         </ul>
 
         <div className="flex items-center gap-1.5 sm:gap-2">
+          <a
+            href="/ar/"
+            hrefLang="ar"
+            lang="ar"
+            className="inline-flex h-9 items-center justify-center rounded-full border border-gray-200 bg-white px-3 text-sm font-medium text-ink-900 transition-colors hover:bg-gray-50 dark:border-white/10 dark:bg-white/5 dark:text-ink-100 dark:hover:bg-white/[0.08]"
+          >
+            العربية
+          </a>
           <ThemeToggle />
           <button
             onClick={() => setOpen((v) => !v)}
