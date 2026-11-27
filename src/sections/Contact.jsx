@@ -26,7 +26,7 @@ const channels = [
   {
     icon: MapPin,
     label: "Visit our office",
-    sub: "M35, Abu Dhabi · 08:00–20:00 weekdays · 08:00–14:00 weekends.",
+    sub: "M35, Abu Dhabi · Mon–Sat 08:00–20:00 · Sunday closed.",
     href: "https://maps.google.com/?q=Abu+Dhabi+M35",
     external: true,
   },

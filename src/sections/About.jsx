@@ -103,7 +103,7 @@ const locations = [
     code: "M35 — Headquarters",
     geo: "24.4539°N · 54.3773°E",
     headquarters: true,
-    desc: "Our main warehouse and HQ. Open 08:00–20:00 weekdays, 08:00–14:00 weekends. Dedicated cold rooms, climate & PEST controlled environments, and an inventory tracking platform for partners.",
+    desc: "Our main warehouse and HQ. Open Monday–Saturday 08:00–20:00, closed Sunday. Dedicated cold rooms, climate & PEST controlled environments, and an inventory tracking platform for partners.",
     tags: ["MOHAP approved", "Cold-chain", "24/7 dispatch"],
   },
   {
