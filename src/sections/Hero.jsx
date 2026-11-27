@@ -5,9 +5,12 @@ import {
   ShieldCheck,
   Truck,
   CreditCard,
-  Sparkles,
   PackageCheck,
   Thermometer,
+  BadgeCheck,
+  Landmark,
+  Building2,
+  Stethoscope,
 } from "lucide-react";
 
 export default function Hero() {
@@ -124,30 +127,44 @@ function HeroVisual() {
       <div className="card card-glow p-2.5 sm:p-4">
         <div className="grid grid-cols-12 gap-2.5 sm:gap-4">
           <div className="col-span-12 md:col-span-8 rounded-2xl border border-gray-200/70 bg-gray-50/80 p-4 sm:p-6 overflow-hidden relative dark:border-white/10 dark:bg-ink-900/70">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-[10px] sm:text-xs text-ink-500 dark:text-ink-300">
-                <Sparkles className="h-3.5 w-3.5 text-brand-pink" />
-                <span className="uppercase tracking-[0.18em] sm:tracking-[0.2em]">Order Console</span>
+                <BadgeCheck className="h-3.5 w-3.5 text-brand-pink" />
+                <span className="uppercase tracking-[0.18em] sm:tracking-[0.2em]">Trusted Supplier</span>
               </div>
-              <div className="flex gap-1.5">
-                <span className="h-2 w-2 rounded-full bg-ink-200 dark:bg-white/15" />
-                <span className="h-2 w-2 rounded-full bg-ink-200 dark:bg-white/15" />
-                <span className="h-2 w-2 rounded-full bg-ink-200 dark:bg-white/15" />
-              </div>
+              <span className="rounded-full border border-gray-200 bg-white px-2 py-0.5 text-[10px] font-medium text-ink-600 dark:border-white/10 dark:bg-white/5 dark:text-ink-200 sm:text-[11px]">
+                MOH 2625 · HAAD PF5020
+              </span>
             </div>
 
-            <div className="mt-5 grid gap-1.5 font-mono text-[10.5px] leading-relaxed text-ink-700 dark:text-ink-200 sm:mt-6 sm:gap-2 sm:text-[12px]">
-              <Line tag="POST" path="/orders" status="201" />
-              <Line tag="GET" path="/inventory/UAE-AUH-01" status="200" />
-              <Line tag="POST" path="/delivery/dispatch" status="201" />
-              <Line tag="GET" path="/storage/temp" status="200" />
+            <h3 className="mt-4 text-base font-bold tracking-tight text-ink-900 dark:text-white sm:mt-5 sm:text-xl">
+              Licensed, quality-assured supply for every sector.
+            </h3>
+
+            <div className="mt-4 grid gap-2 sm:mt-5 sm:grid-cols-3 sm:gap-3">
+              <Sector
+                icon={<Landmark className="h-4 w-4" />}
+                title="Government"
+                text="Ministries, public hospitals and health authorities."
+              />
+              <Sector
+                icon={<Building2 className="h-4 w-4" />}
+                title="Semi-government"
+                text="Government-linked healthcare groups and institutions."
+              />
+              <Sector
+                icon={<Stethoscope className="h-4 w-4" />}
+                title="Private sector"
+                text="Hospitals, clinics, pharmacies and distributors."
+              />
             </div>
 
             <div className="pointer-events-none absolute inset-x-6 bottom-4 hidden h-px hairline sm:block" />
             <div className="mt-5 flex flex-wrap items-center gap-2 sm:mt-6 sm:gap-3">
-              <Chip icon={<PackageCheck className="h-3 w-3 sm:h-3.5 sm:w-3.5" />} label="2,184 SKUs" />
+              <Chip icon={<ShieldCheck className="h-3 w-3 sm:h-3.5 sm:w-3.5" />} label="MOHAP licensed" />
+              <Chip icon={<PackageCheck className="h-3 w-3 sm:h-3.5 sm:w-3.5" />} label="Every product quality-checked" />
+              <Chip icon={<Thermometer className="h-3 w-3 sm:h-3.5 sm:w-3.5" />} label="2°–8°C cold chain" />
               <Chip icon={<Truck className="h-3 w-3 sm:h-3.5 sm:w-3.5" />} label="Same-day · UAE-wide" />
-              <Chip icon={<Thermometer className="h-3 w-3 sm:h-3.5 sm:w-3.5" />} label="2°–8°C verified" />
             </div>
           </div>
 
@@ -177,19 +194,16 @@ function HeroVisual() {
   );
 }
 
-function Line({ tag, path, status }) {
-  const tagColor =
-    tag === "POST"
-      ? "text-brand-pink"
-      : tag === "GET"
-      ? "text-brand-indigo"
-      : "text-ink-700";
+function Sector({ icon, title, text }) {
   return (
-    <div className="flex items-center gap-2 rounded-xl border border-gray-200/70 bg-white px-2.5 py-1.5 dark:border-white/[0.06] dark:bg-white/[0.02] sm:gap-3 sm:px-3 sm:py-2">
-      <span className={`w-10 flex-none font-semibold sm:w-12 ${tagColor}`}>{tag}</span>
-      <span className="flex-1 truncate text-ink-800 dark:text-ink-100">{path}</span>
-      <span className="text-emerald-600 dark:text-emerald-300/90">{status}</span>
-      <span className="inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(52,211,153,0.7)] dark:bg-emerald-400" />
+    <div className="rounded-xl border border-gray-200/70 bg-white p-3 dark:border-white/[0.06] dark:bg-white/[0.02] sm:p-4">
+      <div className="flex items-center gap-2">
+        <span className="inline-flex h-7 w-7 flex-none items-center justify-center rounded-lg bg-brand-gradient text-white">
+          {icon}
+        </span>
+        <span className="text-sm font-semibold text-ink-900 dark:text-white">{title}</span>
+      </div>
+      <p className="mt-2 text-xs leading-relaxed text-ink-600 dark:text-ink-200 sm:text-[13px]">{text}</p>
     </div>
   );
 }
