@@ -115,7 +115,17 @@
 </script>
 </head>
   <body class="antialiased">
+    <style>
+      #pm-loader{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#FAFAFB;animation:pm-giveup .4s ease 10s forwards}
+      html.dark #pm-loader{background:#0A0A12}
+      #pm-loader img{width:72px;height:72px;animation:pm-pulse 1.4s ease-in-out infinite}
+      @keyframes pm-pulse{0%,100%{opacity:.45;transform:scale(.94)}50%{opacity:1;transform:scale(1)}}
+      @keyframes pm-giveup{to{opacity:0;visibility:hidden}}
+    </style>
+    <noscript><style>#pm-loader{display:none}</style></noscript>
     <div id="root">
+      <!-- Branded loading screen shown until the app loads (covers the search-engine text below). -->
+      <div id="pm-loader" aria-hidden="true"><img src="/brand/logo-mark.png" alt="" width="72" height="72" /></div>
       <!-- Plain-text version of the page for search engines; React replaces it as soon as the app loads. -->
       <main style="max-width:760px;margin:0 auto;padding:48px 20px;font-family:Inter,system-ui,sans-serif;color:#0F0F1A;line-height:1.6">
         <p>MOH 2625 · HAAD PF5020 · UAE Licensed</p>
